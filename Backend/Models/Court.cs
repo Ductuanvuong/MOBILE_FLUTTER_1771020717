@@ -6,7 +6,7 @@ namespace PcmBackend.Models
     /// <summary>
     /// Bảng sân - Tên bảng: [xxx]_Courts
     /// </summary>
-    [Table("734_Courts")]
+    [Table("717_Courts")]
     public class Court
     {
         [Key]

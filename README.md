@@ -1,153 +1,152 @@
-# 🎾 Pickleball Club Management - Vợt Thủ Phố Núi
+# Hệ Thống Quản Lý CLB Pickleball
 
-**Sinh viên**: Đỗ Văn Tuyên  
-**MSSV**: xxxxx734  
-**Lớp**: CNTT 17-08
-
-Hệ thống quản lý CLB Pickleball hoàn chỉnh với Backend (ASP.NET Core 8 Web API), Frontend (Flutter Mobile/Web), và Database (SQLite).
+**Sinh viên:** Vương Đức Tuấn  
+**MSSV:** 1771020717  
+**Lớp:** CNTT 17-08
 
 ---
 
-## 🌐 Demo Links (Đã Deploy)
+## Demo Trực Tuyến
 
-| Thành phần | Link |
-|------------|------|
-| **🖥️ Flutter Web** | https://pcm-pcmfrontend.vercel.app |
-| **⚙️ Backend API** | https://pcm-backend-v1-1.onrender.com |
-| **📖 Swagger API Docs** | https://pcm-backend-v1-1.onrender.com/swagger |
-| **🐳 Docker Hub** | https://hub.docker.com/r/ngocmi/pcm-backend |
+- **Frontend:** https://pcm-frontend-v2.vercel.app
+- **Backend API:** https://pcm-backend-717-latest.onrender.com/swagger
+- **Docker:** https://hub.docker.com/r/ngocmi/pcm-backend-717
 
-### 🔐 Tài khoản Demo
-
-| Email | Password | Role |
-|-------|----------|------|
-| `admin@pcm.com` | `Admin123` | Admin |
-| `user@pcm.com` | `User1234` | User |
+**Tài khoản demo:**
+- Admin: `admin@pcm.com` / `Admin@123`
+- Member: `member1@pcm.com` / `Member@123`
 
 ---
 
-## 📁 Cấu trúc dự án
+## Công Nghệ
+
+**Backend:**
+- ASP.NET Core 8.0 Web API
+- Entity Framework Core (SQLite)
+- JWT Authentication
+- SignalR (Realtime)
+- Docker
+
+**Frontend:**
+- Flutter 3.x (Mobile & Web)
+- Provider (State Management)
+- Dio (HTTP Client)
+- SignalR Client
+
+---
+
+## Cấu Trúc
 
 ```
-bai_kiem_tra_nang_cao/
-├── Backend/              # ASP.NET Core Web API 8.0
-│   ├── Controllers/      # 10 API Controllers (incl. AdminController)
-│   ├── Models/           # Entity Models (prefix 734_)
-│   ├── Data/             # ApplicationDbContext (SQLite) + Seeder
-│   ├── DTOs/             # Data Transfer Objects
-│   ├── Hubs/             # SignalR Hub cho Real-time features
-│   ├── Services/         # Background Services
-│   ├── Dockerfile        # Docker build config
-│   └── Program.cs        # Config CORS, JWT, Swagger, DI
-└── Frontend/             # Flutter Mobile App
-    ├── lib/
-    │   ├── models/       # Dart models
-    │   ├── providers/    # State management (Provider)
-    │   ├── screens/      # Màn hình chính (Admin, Booking, Wallet...)
-    │   ├── services/     # API Service (Dio) + SignalR Service
-    │   └── widgets/      # Reusable widgets & Charts
-    └── pubspec.yaml
+MOBILE_FLUTTER_1771020717/
+├── Backend/              # ASP.NET Core API
+│   ├── Controllers/      # API Controllers
+│   ├── Models/           # Entity Models (717_*)
+│   ├── Data/             # DbContext & Seeder
+│   └── Dockerfile
+├── Frontend/             # Flutter App
+│   ├── lib/
+│   │   ├── models/
+│   │   ├── providers/
+│   │   ├── screens/
+│   │   └── services/
+│   └── pubspec.yaml
+└── README.md
 ```
 
 ---
 
-## 🛠️ Tech Stack
+## Chạy Local
 
 ### Backend
-- **Framework**: ASP.NET Core 8 Web API
-- **Database**: SQLite (Entity Framework Core Code First)
-- **Authentication**: JWT Bearer Tokens
-- **Real-time**: SignalR (WebSockets)
-- **API Documentation**: Swagger/OpenAPI
-- **Deployment**: Docker, Render.com
+```bash
+cd Backend
+dotnet restore
+dotnet run
+# API: http://localhost:5001
+# Swagger: http://localhost:5001/swagger
+```
 
 ### Frontend
-- **Framework**: Flutter 3.x (Hỗ trợ Mobile & Web)
-- **State Management**: Provider
-- **Networking**: Dio (HTTP Client)
-- **Real-time**: SignalR Client
-- **Charts**: FL Chart (Admin Dashboard)
-- **Storage**: Flutter Secure Storage
-- **Deployment**: Vercel
-
----
-
-## 🚀 Hướng dẫn chạy Local
-
-### 1️⃣ Backend API
-
-```cmd
-cd Backend
-
-# Restore packages
-dotnet restore
-
-# Chạy API
-dotnet run
-```
-
-✅ API URL: `http://localhost:5000`  
-✅ Swagger UI: `http://localhost:5000/swagger`
-
-### 2️⃣ Frontend Flutter
-
-```cmd
-cd Frontend
-
-# Lấy dependencies
-flutter pub get
-
-# Chạy trên Chrome (Web)
-flutter run -d chrome
-
-# Build APK Android
-flutter build apk --release
-```
-
-📱 File APK: `Frontend/build/app/outputs/flutter-apk/app-release.apk`
-
----
-
-## 🐳 Chạy bằng Docker
-
-### Pull và chạy Backend từ Docker Hub:
-
 ```bash
-docker run -d -p 5000:8080 ngocmi/pcm-backend:v1
+cd Frontend
+flutter pub get
+flutter run -d chrome
 ```
 
-Truy cập: `http://localhost:5000/swagger`
+### Build APK
+```bash
+cd Frontend
+flutter build apk --release
+# Output: Frontend/build/app/outputs/flutter-apk/app-release.apk
+```
 
 ---
 
-## 📱 Tính năng Chính
+## Chức Năng
 
-### 💼 Admin Dashboard
-- **Tổng quan tài chính**: Xem tổng quỹ CLB, doanh thu tháng này.
-- **Biểu đồ doanh thu**: Chart trực quan theo dõi thu/chi 12 tháng gần nhất.
-- **Xét duyệt nạp tiền**: Approve/Reject các yêu cầu nạp tiền từ thành viên.
-- **Thống kê**: Số lượng thành viên theo hạng (Tier), số booking, giải đấu đang mở.
-
-### 🏆 Giải đấu & Booking
-- **Đặt sân**: Lịch trực quan, chọn giờ trống, thanh toán bằng ví.
-- **Recurring Booking**: Đặt sân cố định hàng tuần (chỉ dành cho VIP/Diamond).
-- **Giải đấu**: Tự động tạo lịch thi đấu, cập nhật tỉ số Real-time.
-
-### 💰 Quản lý Ví (Wallet)
-- **Nạp tiền**: Upload ảnh bằng chứng chuyển khoản.
-- **Lịch sử**: Xem chi tiết từng giao dịch.
-- **Hạng thành viên (Tier)**: Tích điểm để lên hạng và nhận ưu đãi.
-
-### 🔔 Real-time & Tiện ích
-- **Thông báo**: Nhận thông báo ngay lập tức khi có sự kiện mới.
-- **Auto Cancel**: Booking chưa thanh toán sẽ tự hủy sau 15 phút.
-- **Auto Remind**: Gửi notification nhắc lịch trước 24h.
+✅ Đăng ký/Đăng nhập (JWT)  
+✅ Quản lý thành viên (4 hạng: Standard, Silver, Gold, Diamond)  
+✅ Quản lý sân pickleball  
+✅ Đặt sân và thanh toán qua ví  
+✅ Tổ chức giải đấu  
+✅ Ví điện tử & nạp tiền  
+✅ Dashboard admin với biểu đồ  
+✅ Thông báo realtime (SignalR)  
+✅ Theme sáng/tối  
 
 ---
 
-## 🎓 Sinh viên thực hiện
+## Database
 
-**MSSV**: xxxxx734  
-**Họ tên**: Đỗ Văn Tuyên  
-**Lớp**: CNTT 17-08  
-**Năm**: 2026
+**Tables với prefix `717_`:**
+- `717_Members` - Thành viên
+- `717_Courts` - Sân
+- `717_Bookings` - Đặt sân
+- `717_Tournaments` - Giải đấu
+- `717_WalletTransactions` - Giao dịch
+- `717_News` - Tin tức
+- `717_Notifications` - Thông báo
+
+---
+
+## Deployment
+
+**Backend (Render.com):**
+```bash
+docker build -t ngocmi/pcm-backend-717:latest .
+docker push ngocmi/pcm-backend-717:latest
+```
+
+**Frontend (Vercel):**
+```bash
+flutter build web --release
+cd build/web
+npx vercel --prod
+```
+
+---
+
+## API Endpoints
+
+- `POST /api/auth/login` - Đăng nhập
+- `GET /api/members` - Danh sách thành viên
+- `GET /api/courts` - Danh sách sân
+- `POST /api/bookings` - Đặt sân
+- `GET /api/tournaments` - Giải đấu
+- `POST /api/wallet/deposit` - Nạp tiền
+- `GET /api/admin/dashboard` - Dashboard
+
+**Chi tiết:** https://pcm-backend-717-latest.onrender.com/swagger
+
+---
+
+## Lưu Ý
+
+- Render free tier: Backend "ngủ" sau 15 phút, cần 30-60s để khởi động lại
+- Database SQLite được tạo tự động khi chạy backend lần đầu
+- Dữ liệu mẫu được seed tự động
+
+---
+
+**Cảm ơn thầy/cô!** 🎉

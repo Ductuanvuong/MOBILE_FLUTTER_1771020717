@@ -1,17 +1,17 @@
 {
   "format": 1,
   "restore": {
-    "D:\\Mobile\\bai_kiem_tra_nang_cao\\Backend\\PcmBackend.csproj": {}
+    "D:\\MOBILE_FLUTTER_1771020717\\Backend\\PcmBackend.csproj": {}
   },
   "projects": {
-    "D:\\Mobile\\bai_kiem_tra_nang_cao\\Backend\\PcmBackend.csproj": {
+    "D:\\MOBILE_FLUTTER_1771020717\\Backend\\PcmBackend.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "D:\\Mobile\\bai_kiem_tra_nang_cao\\Backend\\PcmBackend.csproj",
+        "projectUniqueName": "D:\\MOBILE_FLUTTER_1771020717\\Backend\\PcmBackend.csproj",
         "projectName": "PcmBackend",
-        "projectPath": "D:\\Mobile\\bai_kiem_tra_nang_cao\\Backend\\PcmBackend.csproj",
+        "projectPath": "D:\\MOBILE_FLUTTER_1771020717\\Backend\\PcmBackend.csproj",
         "packagesPath": "C:\\Users\\dovan\\.nuget\\packages\\",
-        "outputPath": "D:\\Mobile\\bai_kiem_tra_nang_cao\\Backend\\obj\\",
+        "outputPath": "D:\\MOBILE_FLUTTER_1771020717\\Backend\\obj\\",
         "projectStyle": "PackageReference",
         "fallbackFolders": [
           "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"

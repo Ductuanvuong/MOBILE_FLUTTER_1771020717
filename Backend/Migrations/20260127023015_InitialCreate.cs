@@ -1,4 +1,4 @@
-﻿using System;
+using System;
 using Microsoft.EntityFrameworkCore.Migrations;
 
 #nullable disable
@@ -12,7 +12,7 @@ namespace PcmBackend.Migrations
         protected override void Up(MigrationBuilder migrationBuilder)
         {
             migrationBuilder.CreateTable(
-                name: "734_Courts",
+                name: "717_Courts",
                 columns: table => new
                 {
                     Id = table.Column<int>(type: "INTEGER", nullable: false)
@@ -24,11 +24,11 @@ namespace PcmBackend.Migrations
                 },
                 constraints: table =>
                 {
-                    table.PrimaryKey("PK_734_Courts", x => x.Id);
+                    table.PrimaryKey("PK_717_Courts", x => x.Id);
                 });
 
             migrationBuilder.CreateTable(
-                name: "734_Tournaments",
+                name: "717_Tournaments",
                 columns: table => new
                 {
                     Id = table.Column<int>(type: "INTEGER", nullable: false)
@@ -47,7 +47,7 @@ namespace PcmBackend.Migrations
                 },
                 constraints: table =>
                 {
-                    table.PrimaryKey("PK_734_Tournaments", x => x.Id);
+                    table.PrimaryKey("PK_717_Tournaments", x => x.Id);
                 });
 
             migrationBuilder.CreateTable(
@@ -111,7 +111,7 @@ namespace PcmBackend.Migrations
                 });
 
             migrationBuilder.CreateTable(
-                name: "734_Members",
+                name: "717_Members",
                 columns: table => new
                 {
                     Id = table.Column<int>(type: "INTEGER", nullable: false)
@@ -128,9 +128,9 @@ namespace PcmBackend.Migrations
                 },
                 constraints: table =>
                 {
-                    table.PrimaryKey("PK_734_Members", x => x.Id);
+                    table.PrimaryKey("PK_717_Members", x => x.Id);
                     table.ForeignKey(
-                        name: "FK_734_Members_AspNetUsers_UserId",
+                        name: "FK_717_Members_AspNetUsers_UserId",
                         column: x => x.UserId,
                         principalTable: "AspNetUsers",
                         principalColumn: "Id",
@@ -223,7 +223,7 @@ namespace PcmBackend.Migrations
                 });
 
             migrationBuilder.CreateTable(
-                name: "734_Matches",
+                name: "717_Matches",
                 columns: table => new
                 {
                     Id = table.Column<int>(type: "INTEGER", nullable: false)
@@ -247,46 +247,46 @@ namespace PcmBackend.Migrations
                 },
                 constraints: table =>
                 {
-                    table.PrimaryKey("PK_734_Matches", x => x.Id);
+                    table.PrimaryKey("PK_717_Matches", x => x.Id);
                     table.ForeignKey(
-                        name: "FK_734_Matches_734_Courts_CourtId",
+                        name: "FK_717_Matches_717_Courts_CourtId",
                         column: x => x.CourtId,
-                        principalTable: "734_Courts",
+                        principalTable: "717_Courts",
                         principalColumn: "Id");
                     table.ForeignKey(
-                        name: "FK_734_Matches_734_Members_Team1_Player1Id",
+                        name: "FK_717_Matches_717_Members_Team1_Player1Id",
                         column: x => x.Team1_Player1Id,
-                        principalTable: "734_Members",
+                        principalTable: "717_Members",
                         principalColumn: "Id",
                         onDelete: ReferentialAction.Restrict);
                     table.ForeignKey(
-                        name: "FK_734_Matches_734_Members_Team1_Player2Id",
+                        name: "FK_717_Matches_717_Members_Team1_Player2Id",
                         column: x => x.Team1_Player2Id,
-                        principalTable: "734_Members",
+                        principalTable: "717_Members",
                         principalColumn: "Id",
                         onDelete: ReferentialAction.Restrict);
                     table.ForeignKey(
-                        name: "FK_734_Matches_734_Members_Team2_Player1Id",
+                        name: "FK_717_Matches_717_Members_Team2_Player1Id",
                         column: x => x.Team2_Player1Id,
-                        principalTable: "734_Members",
+                        principalTable: "717_Members",
                         principalColumn: "Id",
                         onDelete: ReferentialAction.Restrict);
                     table.ForeignKey(
-                        name: "FK_734_Matches_734_Members_Team2_Player2Id",
+                        name: "FK_717_Matches_717_Members_Team2_Player2Id",
                         column: x => x.Team2_Player2Id,
-                        principalTable: "734_Members",
+                        principalTable: "717_Members",
                         principalColumn: "Id",
                         onDelete: ReferentialAction.Restrict);
                     table.ForeignKey(
-                        name: "FK_734_Matches_734_Tournaments_TournamentId",
+                        name: "FK_717_Matches_717_Tournaments_TournamentId",
                         column: x => x.TournamentId,
-                        principalTable: "734_Tournaments",
+                        principalTable: "717_Tournaments",
                         principalColumn: "Id",
                         onDelete: ReferentialAction.SetNull);
                 });
 
             migrationBuilder.CreateTable(
-                name: "734_News",
+                name: "717_News",
                 columns: table => new
                 {
                     Id = table.Column<int>(type: "INTEGER", nullable: false)
@@ -300,16 +300,16 @@ namespace PcmBackend.Migrations
                 },
                 constraints: table =>
                 {
-                    table.PrimaryKey("PK_734_News", x => x.Id);
+                    table.PrimaryKey("PK_717_News", x => x.Id);
                     table.ForeignKey(
-                        name: "FK_734_News_734_Members_CreatedByMemberId",
+                        name: "FK_717_News_717_Members_CreatedByMemberId",
                         column: x => x.CreatedByMemberId,
-                        principalTable: "734_Members",
+                        principalTable: "717_Members",
                         principalColumn: "Id");
                 });
 
             migrationBuilder.CreateTable(
-                name: "734_Notifications",
+                name: "717_Notifications",
                 columns: table => new
                 {
                     Id = table.Column<int>(type: "INTEGER", nullable: false)
@@ -323,17 +323,17 @@ namespace PcmBackend.Migrations
                 },
                 constraints: table =>
                 {
-                    table.PrimaryKey("PK_734_Notifications", x => x.Id);
+                    table.PrimaryKey("PK_717_Notifications", x => x.Id);
                     table.ForeignKey(
-                        name: "FK_734_Notifications_734_Members_ReceiverId",
+                        name: "FK_717_Notifications_717_Members_ReceiverId",
                         column: x => x.ReceiverId,
-                        principalTable: "734_Members",
+                        principalTable: "717_Members",
                         principalColumn: "Id",
                         onDelete: ReferentialAction.Cascade);
                 });
 
             migrationBuilder.CreateTable(
-                name: "734_TournamentParticipants",
+                name: "717_TournamentParticipants",
                 columns: table => new
                 {
                     Id = table.Column<int>(type: "INTEGER", nullable: false)
@@ -348,28 +348,28 @@ namespace PcmBackend.Migrations
                 },
                 constraints: table =>
                 {
-                    table.PrimaryKey("PK_734_TournamentParticipants", x => x.Id);
+                    table.PrimaryKey("PK_717_TournamentParticipants", x => x.Id);
                     table.ForeignKey(
-                        name: "FK_734_TournamentParticipants_734_Members_MemberId",
+                        name: "FK_717_TournamentParticipants_717_Members_MemberId",
                         column: x => x.MemberId,
-                        principalTable: "734_Members",
+                        principalTable: "717_Members",
                         principalColumn: "Id",
                         onDelete: ReferentialAction.Restrict);
                     table.ForeignKey(
-                        name: "FK_734_TournamentParticipants_734_Members_PartnerId",
+                        name: "FK_717_TournamentParticipants_717_Members_PartnerId",
                         column: x => x.PartnerId,
-                        principalTable: "734_Members",
+                        principalTable: "717_Members",
                         principalColumn: "Id");
                     table.ForeignKey(
-                        name: "FK_734_TournamentParticipants_734_Tournaments_TournamentId",
+                        name: "FK_717_TournamentParticipants_717_Tournaments_TournamentId",
                         column: x => x.TournamentId,
-                        principalTable: "734_Tournaments",
+                        principalTable: "717_Tournaments",
                         principalColumn: "Id",
                         onDelete: ReferentialAction.Cascade);
                 });
 
             migrationBuilder.CreateTable(
-                name: "734_WalletTransactions",
+                name: "717_WalletTransactions",
                 columns: table => new
                 {
                     Id = table.Column<int>(type: "INTEGER", nullable: false)
@@ -385,17 +385,17 @@ namespace PcmBackend.Migrations
                 },
                 constraints: table =>
                 {
-                    table.PrimaryKey("PK_734_WalletTransactions", x => x.Id);
+                    table.PrimaryKey("PK_717_WalletTransactions", x => x.Id);
                     table.ForeignKey(
-                        name: "FK_734_WalletTransactions_734_Members_MemberId",
+                        name: "FK_717_WalletTransactions_717_Members_MemberId",
                         column: x => x.MemberId,
-                        principalTable: "734_Members",
+                        principalTable: "717_Members",
                         principalColumn: "Id",
                         onDelete: ReferentialAction.Restrict);
                 });
 
             migrationBuilder.CreateTable(
-                name: "734_Bookings",
+                name: "717_Bookings",
                 columns: table => new
                 {
                     Id = table.Column<int>(type: "INTEGER", nullable: false)
@@ -414,116 +414,116 @@ namespace PcmBackend.Migrations
                 },
                 constraints: table =>
                 {
-                    table.PrimaryKey("PK_734_Bookings", x => x.Id);
+                    table.PrimaryKey("PK_717_Bookings", x => x.Id);
                     table.ForeignKey(
-                        name: "FK_734_Bookings_734_Bookings_ParentBookingId",
+                        name: "FK_717_Bookings_717_Bookings_ParentBookingId",
                         column: x => x.ParentBookingId,
-                        principalTable: "734_Bookings",
+                        principalTable: "717_Bookings",
                         principalColumn: "Id",
                         onDelete: ReferentialAction.Restrict);
                     table.ForeignKey(
-                        name: "FK_734_Bookings_734_Courts_CourtId",
+                        name: "FK_717_Bookings_717_Courts_CourtId",
                         column: x => x.CourtId,
-                        principalTable: "734_Courts",
+                        principalTable: "717_Courts",
                         principalColumn: "Id",
                         onDelete: ReferentialAction.Restrict);
                     table.ForeignKey(
-                        name: "FK_734_Bookings_734_Members_MemberId",
+                        name: "FK_717_Bookings_717_Members_MemberId",
                         column: x => x.MemberId,
-                        principalTable: "734_Members",
+                        principalTable: "717_Members",
                         principalColumn: "Id",
                         onDelete: ReferentialAction.Restrict);
                     table.ForeignKey(
-                        name: "FK_734_Bookings_734_WalletTransactions_TransactionId",
+                        name: "FK_717_Bookings_717_WalletTransactions_TransactionId",
                         column: x => x.TransactionId,
-                        principalTable: "734_WalletTransactions",
+                        principalTable: "717_WalletTransactions",
                         principalColumn: "Id");
                 });
 
             migrationBuilder.CreateIndex(
-                name: "IX_734_Bookings_CourtId_StartTime_EndTime",
-                table: "734_Bookings",
+                name: "IX_717_Bookings_CourtId_StartTime_EndTime",
+                table: "717_Bookings",
                 columns: new[] { "CourtId", "StartTime", "EndTime" });
 
             migrationBuilder.CreateIndex(
-                name: "IX_734_Bookings_MemberId",
-                table: "734_Bookings",
+                name: "IX_717_Bookings_MemberId",
+                table: "717_Bookings",
                 column: "MemberId");
 
             migrationBuilder.CreateIndex(
-                name: "IX_734_Bookings_ParentBookingId",
-                table: "734_Bookings",
+                name: "IX_717_Bookings_ParentBookingId",
+                table: "717_Bookings",
                 column: "ParentBookingId");
 
             migrationBuilder.CreateIndex(
-                name: "IX_734_Bookings_TransactionId",
-                table: "734_Bookings",
+                name: "IX_717_Bookings_TransactionId",
+                table: "717_Bookings",
                 column: "TransactionId");
 
             migrationBuilder.CreateIndex(
-                name: "IX_734_Matches_CourtId",
-                table: "734_Matches",
+                name: "IX_717_Matches_CourtId",
+                table: "717_Matches",
                 column: "CourtId");
 
             migrationBuilder.CreateIndex(
-                name: "IX_734_Matches_Team1_Player1Id",
-                table: "734_Matches",
+                name: "IX_717_Matches_Team1_Player1Id",
+                table: "717_Matches",
                 column: "Team1_Player1Id");
 
             migrationBuilder.CreateIndex(
-                name: "IX_734_Matches_Team1_Player2Id",
-                table: "734_Matches",
+                name: "IX_717_Matches_Team1_Player2Id",
+                table: "717_Matches",
                 column: "Team1_Player2Id");
 
             migrationBuilder.CreateIndex(
-                name: "IX_734_Matches_Team2_Player1Id",
-                table: "734_Matches",
+                name: "IX_717_Matches_Team2_Player1Id",
+                table: "717_Matches",
                 column: "Team2_Player1Id");
 
             migrationBuilder.CreateIndex(
-                name: "IX_734_Matches_Team2_Player2Id",
-                table: "734_Matches",
+                name: "IX_717_Matches_Team2_Player2Id",
+                table: "717_Matches",
                 column: "Team2_Player2Id");
 
             migrationBuilder.CreateIndex(
-                name: "IX_734_Matches_TournamentId",
-                table: "734_Matches",
+                name: "IX_717_Matches_TournamentId",
+                table: "717_Matches",
                 column: "TournamentId");
 
             migrationBuilder.CreateIndex(
-                name: "IX_734_Members_UserId",
-                table: "734_Members",
+                name: "IX_717_Members_UserId",
+                table: "717_Members",
                 column: "UserId",
                 unique: true);
 
             migrationBuilder.CreateIndex(
-                name: "IX_734_News_CreatedByMemberId",
-                table: "734_News",
+                name: "IX_717_News_CreatedByMemberId",
+                table: "717_News",
                 column: "CreatedByMemberId");
 
             migrationBuilder.CreateIndex(
-                name: "IX_734_Notifications_ReceiverId_IsRead",
-                table: "734_Notifications",
+                name: "IX_717_Notifications_ReceiverId_IsRead",
+                table: "717_Notifications",
                 columns: new[] { "ReceiverId", "IsRead" });
 
             migrationBuilder.CreateIndex(
-                name: "IX_734_TournamentParticipants_MemberId",
-                table: "734_TournamentParticipants",
+                name: "IX_717_TournamentParticipants_MemberId",
+                table: "717_TournamentParticipants",
                 column: "MemberId");
 
             migrationBuilder.CreateIndex(
-                name: "IX_734_TournamentParticipants_PartnerId",
-                table: "734_TournamentParticipants",
+                name: "IX_717_TournamentParticipants_PartnerId",
+                table: "717_TournamentParticipants",
                 column: "PartnerId");
 
             migrationBuilder.CreateIndex(
-                name: "IX_734_TournamentParticipants_TournamentId",
-                table: "734_TournamentParticipants",
+                name: "IX_717_TournamentParticipants_TournamentId",
+                table: "717_TournamentParticipants",
                 column: "TournamentId");
 
             migrationBuilder.CreateIndex(
-                name: "IX_734_WalletTransactions_MemberId",
-                table: "734_WalletTransactions",
+                name: "IX_717_WalletTransactions_MemberId",
+                table: "717_WalletTransactions",
                 column: "MemberId");
 
             migrationBuilder.CreateIndex(
@@ -568,19 +568,19 @@ namespace PcmBackend.Migrations
         protected override void Down(MigrationBuilder migrationBuilder)
         {
             migrationBuilder.DropTable(
-                name: "734_Bookings");
+                name: "717_Bookings");
 
             migrationBuilder.DropTable(
-                name: "734_Matches");
+                name: "717_Matches");
 
             migrationBuilder.DropTable(
-                name: "734_News");
+                name: "717_News");
 
             migrationBuilder.DropTable(
-                name: "734_Notifications");
+                name: "717_Notifications");
 
             migrationBuilder.DropTable(
-                name: "734_TournamentParticipants");
+                name: "717_TournamentParticipants");
 
             migrationBuilder.DropTable(
                 name: "AspNetRoleClaims");
@@ -598,19 +598,19 @@ namespace PcmBackend.Migrations
                 name: "AspNetUserTokens");
 
             migrationBuilder.DropTable(
-                name: "734_WalletTransactions");
+                name: "717_WalletTransactions");
 
             migrationBuilder.DropTable(
-                name: "734_Courts");
+                name: "717_Courts");
 
             migrationBuilder.DropTable(
-                name: "734_Tournaments");
+                name: "717_Tournaments");
 
             migrationBuilder.DropTable(
                 name: "AspNetRoles");
 
             migrationBuilder.DropTable(
-                name: "734_Members");
+                name: "717_Members");
 
             migrationBuilder.DropTable(
                 name: "AspNetUsers");

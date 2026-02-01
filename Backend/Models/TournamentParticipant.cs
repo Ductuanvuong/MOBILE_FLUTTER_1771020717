@@ -6,7 +6,7 @@ namespace PcmBackend.Models
     /// <summary>
     /// Bảng người tham gia giải đấu - Tên bảng: [xxx]_TournamentParticipants
     /// </summary>
-    [Table("734_TournamentParticipants")]
+    [Table("717_TournamentParticipants")]
     public class TournamentParticipant
     {
         [Key]

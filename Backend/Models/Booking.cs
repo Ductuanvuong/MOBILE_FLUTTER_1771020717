@@ -6,7 +6,7 @@ namespace PcmBackend.Models
     /// <summary>
     /// Bảng đặt sân - Tên bảng: [xxx]_Bookings
     /// </summary>
-    [Table("734_Bookings")]
+    [Table("717_Bookings")]
     public class Booking
     {
         [Key]

@@ -13,7 +13,7 @@ var builder = WebApplication.CreateBuilder(args);
 // Only set default URLs if ASPNETCORE_URLS is not set (for local development)
 if (string.IsNullOrEmpty(Environment.GetEnvironmentVariable("ASPNETCORE_URLS")))
 {
-    builder.WebHost.UseUrls("http://localhost:5000", "http://0.0.0.0:5000");
+    builder.WebHost.UseUrls("http://localhost:5001", "http://0.0.0.0:5001");
 }
 
 // ==================== Database Configuration ====================

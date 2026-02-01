@@ -6,7 +6,7 @@ namespace PcmBackend.Models
     /// <summary>
     /// Bảng tin tức - Tên bảng: [xxx]_News
     /// </summary>
-    [Table("734_News")]
+    [Table("717_News")]
     public class News
     {
         [Key]

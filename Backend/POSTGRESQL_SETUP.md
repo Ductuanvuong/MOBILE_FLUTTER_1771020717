@@ -13,7 +13,7 @@ Mở file `appsettings.json` và cập nhật thông tin PostgreSQL của bạn:
 ```json
 {
   "ConnectionStrings": {
-    "DefaultConnection": "Host=localhost;Port=5432;Database=pcm734database;Username=postgres;Password=YOUR_PASSWORD"
+    "DefaultConnection": "Host=localhost;Port=5432;Database=pcm717database;Username=postgres;Password=YOUR_PASSWORD"
   }
 }
 ```
@@ -21,7 +21,7 @@ Mở file `appsettings.json` và cập nhật thông tin PostgreSQL của bạn:
 **Thay đổi**:
 - `Host`: Địa chỉ PostgreSQL server (mặc định: `localhost`)
 - `Port`: Cổng PostgreSQL (mặc định: `5432`)
-- `Database`: `pcm734database` (hoặc tên khác bạn muốn)
+- `Database`: `pcm717database` (hoặc tên khác bạn muốn)
 - `Username`: Username PostgreSQL của bạn (thường là `postgres`)
 - `Password`: **Thay bằng password thật của bạn**
 
@@ -62,18 +62,18 @@ dotnet run
 
 ## 🗄️ PostgreSQL sẽ tạo
 
-Database: `pcm734database` với các bảng:
+Database: `pcm717database` với các bảng:
 
-**Custom tables** (prefix 734):
-- `734_Members`
-- `734_WalletTransactions`
-- `734_Courts`
-- `734_Bookings`
-- `734_Tournaments`
-- `734_TournamentParticipants`
-- `734_Matches`
-- `734_News`
-- `734_Notifications`
+**Custom tables** (prefix 717):
+- `717_Members`
+- `717_WalletTransactions`
+- `717_Courts`
+- `717_Bookings`
+- `717_Tournaments`
+- `717_TournamentParticipants`
+- `717_Matches`
+- `717_News`
+- `717_Notifications`
 
 **Identity tables** (prefix Asp):
 - `AspNetUsers`
@@ -92,13 +92,13 @@ Bạn có thể dùng:
 3. **psql command line**:
 
 ```bash
-psql -U postgres -d pcm734database
+psql -U postgres -d pcm717database
 
 # Xem các bảng
 \dt
 
 # Xem data
-SELECT * FROM "734_Members";
+SELECT * FROM "717_Members";
 
 # Thoát
 \q
@@ -111,7 +111,7 @@ SELECT * FROM "734_Members";
 ### PostgreSQL case-sensitive với table names
 
 Trong PostgreSQL, table names có dấu ngoặc kép là **case-sensitive**:
-- `"734_Members"` ≠ `"734_members"`
+- `"717_Members"` ≠ `"717_members"`
 
 EF Core sẽ tự động handle điều này.
 
@@ -151,7 +151,7 @@ Get-Service postgresql*
 ### Tạo lại database từ đầu
 ```bash
 # Xóa database cũ (trong psql)
-DROP DATABASE pcm734database;
+DROP DATABASE pcm717database;
 
 # Tạo lại
 dotnet ef database update

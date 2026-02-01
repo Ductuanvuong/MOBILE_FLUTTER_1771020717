@@ -6,7 +6,7 @@ namespace PcmBackend.Models
     /// <summary>
     /// Bảng giao dịch ví - Tên bảng: [xxx]_WalletTransactions
     /// </summary>
-    [Table("734_WalletTransactions")]
+    [Table("717_WalletTransactions")]
     public class WalletTransaction
     {
         [Key]

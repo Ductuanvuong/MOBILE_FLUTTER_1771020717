@@ -41,10 +41,10 @@ class ThemeProvider extends ChangeNotifier {
     }
   }
 
-  // App color scheme
-  static const Color primaryColor = Color(0xFF00D4AA);
-  static const Color secondaryColor = Color(0xFF6C63FF);
-  static const Color accentColor = Color(0xFFFFB800);
+  // App color scheme - Updated to Blue/Orange/Pink
+  static const Color primaryColor = Color(0xFF2196F3); // Blue
+  static const Color secondaryColor = Color(0xFFFF6B35); // Orange
+  static const Color accentColor = Color(0xFFE91E63); // Pink
 
   static ThemeData get lightTheme {
     return ThemeData(

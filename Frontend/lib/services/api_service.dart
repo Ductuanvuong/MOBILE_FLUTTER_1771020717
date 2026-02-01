@@ -2,8 +2,9 @@ import 'package:dio/dio.dart';
 import 'package:flutter_secure_storage/flutter_secure_storage.dart';
 
 class ApiService {
-  // Production API URL (Render.com)
-  static const String baseUrl = 'https://pcm-backend-v1-1.onrender.com/api';
+  // Production API URL (Render.com) - Updated for 717 deployment
+  static const String baseUrl =
+      'https://pcm-backend-717-latest.onrender.com/api';
 
   late Dio _dio;
   final FlutterSecureStorage _storage = const FlutterSecureStorage();

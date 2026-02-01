@@ -6,7 +6,7 @@ namespace PcmBackend.Models
     /// <summary>
     /// Bảng thông báo - Tên bảng: [xxx]_Notifications
     /// </summary>
-    [Table("734_Notifications")]
+    [Table("717_Notifications")]
     public class Notification
     {
         [Key]

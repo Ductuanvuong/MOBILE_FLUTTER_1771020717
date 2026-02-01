@@ -1,8 +1,8 @@
 {
   "version": 2,
-  "dgSpecHash": "Y8SPvvkTokA=",
+  "dgSpecHash": "RJiKhZCcWaY=",
   "success": true,
-  "projectFilePath": "D:\\Mobile\\bai_kiem_tra_nang_cao\\Backend\\PcmBackend.csproj",
+  "projectFilePath": "D:\\MOBILE_FLUTTER_1771020717\\Backend\\PcmBackend.csproj",
   "expectedPackageFiles": [
     "C:\\Users\\dovan\\.nuget\\packages\\humanizer.core\\2.14.1\\humanizer.core.2.14.1.nupkg.sha512",
     "C:\\Users\\dovan\\.nuget\\packages\\microsoft.aspnetcore.authentication.jwtbearer\\8.0.0\\microsoft.aspnetcore.authentication.jwtbearer.8.0.0.nupkg.sha512",

@@ -3,7 +3,7 @@ using System.ComponentModel.DataAnnotations.Schema;
 
 namespace PcmBackend.Models;
 
-[Table("734_TransactionCategories")]
+[Table("717_TransactionCategories")]
 public class TransactionCategory
 {
     [Key]
